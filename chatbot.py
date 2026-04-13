@@ -2,7 +2,7 @@ import streamlit as st
 from groq import Groq
 
 # Hardcoded API key
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "YOUR_GROQ_API_KEY_HERE"
 
 client = Groq(api_key=GROQ_API_KEY)
 
